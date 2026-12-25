@@ -33,5 +33,5 @@ var Brand = platform.Brand{
 	},
 	Metrics:   map[string]string{"messages": "messages"},
 	About:     []string{"A candle does not solve anything. It makes it easier to sit down and look.", "We think a companion should be honest about being software, keep quiet about what you tell it, and forget when you ask."},
-	DocsIntro: "Talk to Candle from your own apps and manage shared exercises and helplines.",
+	DocsIntro: "Talk to Candle from your own apps and manage shared exercises.",
 }
