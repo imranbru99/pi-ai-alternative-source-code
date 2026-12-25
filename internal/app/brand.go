@@ -31,7 +31,9 @@ var Brand = platform.Brand{
 	Nav: []platform.NavItem{
 		{Href: "/app/exercises", Label: "Exercises", Icon: "list", Min: "viewer"}, {Href: "/app/days", Label: "Days", Icon: "chart", Min: "viewer"}, {Href: "/app/memory", Label: "Memory", Icon: "brain", Min: "viewer"}, {Href: "/app/checkins", Label: "Check-ins", Icon: "bell", Min: "viewer"}, {Href: "/app/helplines", Label: "Helplines", Icon: "help", Min: "viewer"},
 	},
-	Metrics:   map[string]string{"messages": "messages"},
+	Metrics: map[string]string{"messages": "messages"},
+	Post: platform.Post{Title: "A page for the end of the day", Summary: "Three questions that take five minutes.",
+		Body: "A day often ends with the thing that went wrong, because that is the loudest. A few lines can put the rest next to it.\n\nAsk yourself what was heavy, what was light and what can wait until tomorrow. Answer in half sentences. You do not need to find a lesson.\n\nCandle has guided exercises that ask one question after another, and a page where you can note how a day felt. It is software and no replacement for a person. If things feel too heavy for too long, please talk to somebody you trust or to a doctor."},
 	About:     []string{"A candle does not solve anything. It makes it easier to sit down and look.", "We think a companion should be honest about being software, keep quiet about what you tell it, and forget when you ask."},
 	DocsIntro: "Talk to Candle from your own apps and manage shared exercises.",
 }
