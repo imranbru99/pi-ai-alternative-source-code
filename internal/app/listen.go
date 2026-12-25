@@ -44,7 +44,7 @@ func Suggest(s string) string {
 			if n < 2 && w == " and " {
 				continue // the words after “remember” are kept as they are
 			}
-			if i := strings.Index(strings.ToLower(out), w); i > 0 {
+			if i := foldIndex(out, w); i > 0 {
 				out = out[:i]
 			}
 		}
@@ -107,4 +107,18 @@ func Listen(said string, n int) string {
 		return out
 	}
 	return open[n%len(open)]
+}
+
+// foldIndex finds sub in s without regard to case and returns a position in s itself.
+// Lower-casing s first would move positions, because some letters change their length.
+func foldIndex(s, sub string) int {
+	for i := range s {
+		if len(s)-i < len(sub) {
+			break
+		}
+		if strings.EqualFold(s[i:i+len(sub)], sub) {
+			return i
+		}
+	}
+	return -1
 }
